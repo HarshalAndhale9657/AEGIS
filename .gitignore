@@ -12,6 +12,12 @@ env/
 
 # Environment files
 .env
+.env.*
+!.env.example
+
+# Test / notebook caches
+.pytest_cache/
+.ipynb_checkpoints/
 
 # Databases
 *.db
