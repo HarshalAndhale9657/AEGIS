@@ -93,12 +93,12 @@ export default function HeroSection({ onScrollToDashboard }) {
           <div className={styles.statDivider}></div>
           <div className={styles.stat}>
             <span className={styles.statValue}>3/6</span>
-            <span className={styles.statLabel}>Patches Live-Validated</span>
+            <span className={styles.statLabel}>Patches Accepted</span>
           </div>
           <div className={styles.statDivider}></div>
           <div className={styles.stat}>
-            <span className={styles.statValue}>0</span>
-            <span className={styles.statLabel}>Broken Patches Shipped</span>
+            <span className={styles.statValue}>128</span>
+            <span className={styles.statLabel}>Backend Tests</span>
           </div>
         </div>
 

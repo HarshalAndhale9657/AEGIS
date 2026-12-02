@@ -14,7 +14,7 @@ import { useScan } from './hooks/useScan.js';
 import { getConfig, warmUp } from './api/client.js';
 import styles from './App.module.css';
 
-export const REPO_URL = 'https://github.com/HarshalAndhale9657/ANVIL';
+export const REPO_URL = 'https://github.com/HarshalAndhale9657/AEGIS';
 
 export default function App() {
   const dashboardRef = useRef(null);

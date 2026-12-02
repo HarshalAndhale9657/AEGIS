@@ -50,7 +50,7 @@ def _get_client() -> OpenAI:
 # ── Regression Test ──────────────────────────────────────────────────────────
 
 
-_PROJECT_URL = "https://github.com/HarshalAndhale9657/ANVIL"
+_PROJECT_URL = "https://github.com/HarshalAndhale9657/AEGIS"
 
 # Vulnerability classes used to tie the exploit that actually ran back to the
 # recon finding it proved: (class, markers in an exploit script, markers in a

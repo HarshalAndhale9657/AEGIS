@@ -215,7 +215,7 @@ def test_pr_title_body_and_progress_follow_the_exploited_finding(tmp_path, monke
     body = pushed["pr_body"]
     assert "`app.py:27`" in body                          # location of the proven finding
     assert "Also flagged in this file" in body and "app.py:34" in body
-    assert "https://github.com/HarshalAndhale9657/ANVIL" in body
+    assert "https://github.com/HarshalAndhale9657/AEGIS" in body
     assert "](https://github.com)" not in body
     assert "Exploited Vulnerability (proven)" in prompts[0] and "app.py:27" in prompts[0]
     assert "Other findings reported in this file" in prompts[0]
